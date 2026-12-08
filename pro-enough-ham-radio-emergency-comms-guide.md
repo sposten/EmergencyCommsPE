@@ -1662,6 +1662,7 @@ Right channel? → Tone **mode** on and value correct? → Offset direction and 
 - **RF exposure:** human exposure to radio-frequency energy; limited by FCC rules.
 - **RFI (Radio Frequency Interference):** unwanted radio energy in electronics or receivers.
 - **Routine (precedence):** non-urgent traffic.
+- **RTTY (Radioteletype):** a classic keyboard-to-keyboard digital text mode used on HF and VHF.
 - **Rubber duck:** the short flexible antenna supplied with a handheld.
 
 ### S
