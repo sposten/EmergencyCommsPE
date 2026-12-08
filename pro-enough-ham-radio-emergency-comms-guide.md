@@ -1195,7 +1195,7 @@ In mid-December, the NWS forecast office starts talking about a strong coastal s
 |---|---|---|
 | 72 hours out | NWS forecast discussion mentions the storm; review the family plan, refill prescriptions, count oxygen tanks | Charge every battery; test the home station on battery; top up the AA supply |
 | 48 hours out | Call the oxygen supplier and doctor; confirm the utility's medical-needs list | ARES Emergency Coordinator emails an alert; members report availability |
-| 24 hours out | Winter Storm Warning arrives by WEA and NOAA Weather Radio; fuel the car | Print the channel list; pack forms and log sheets |
+| 24 hours out | Winter Storm Warning arrives on NOAA Weather Radio and weather apps (winter storm warnings don't trigger WEA); fuel the car | Print the channel list; pack forms and log sheets |
 | 12 hours out | Block captain and Jordan walk Elm Street and note who may need help | Antenna and coax checked; lightning disconnect plan ready |
 | Storm arrives | Everyone home, phones charged, flashlights out (no candles) | ARES net on standby; Jordan monitoring the repeater |
 
