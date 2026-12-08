@@ -1428,7 +1428,7 @@ Three habits make troubleshooting quick:
 | Service | License | Power | Range (typical) | Best for |
 |---|---|---|---|---|
 | FRS | None | 2 W (0.5 W ch. 8–14) | Blocks to a mile or two | Household, street |
-| GMRS | \$35 now, \$45 after the Dec 2026 order takes effect; 10 years; family; no exam; 18+ | 5–50 W | Miles; county via repeaters | Families, neighborhoods |
+| GMRS | \$35 now, \$45 after the Dec 2026 order takes effect; 10 years; family; no exam; 18+ | 5–50 W (0.5 W ch. 8–14) | Miles; county via repeaters | Families, neighborhoods |
 | MURS | None | 2 W | Similar to FRS, better outdoors | Farms, small groups |
 | CB | None | 4 W AM/FM, 12 W PEP SSB | Several miles (vehicles) | Highway info |
 | Ham (Technician) | Exam, 10 years | Up to 1,500 W (200 W PEP on Technician HF) | Local to county; worldwide on HF | Nets, ARES, digital |
