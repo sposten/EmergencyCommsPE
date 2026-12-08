@@ -472,7 +472,7 @@ The short flexible antenna on a handheld (the "rubber duck") is a compromise bui
 
 #### Two antennas you can build
 
-![Left: a quarter-wave vertical with three sloping radials, about 19 inches tall on 2 meters. Right: a half-wave dipole fed at the center, about 66 feet total on 40 meters](figures/fig_antennas.svg)
+![Left: a quarter-wave vertical with sloping radials, about 19 inches tall on 2 meters. Right: a half-wave dipole fed at the center, about 66 feet total on 40 meters](figures/fig_antennas.svg)
 
 *Figure 4. The two classic beginner antennas. A quarter-wave vertical needs a ground plane (radials or a metal car roof); a half-wave dipole is two quarter-wave wires fed in the middle.*
 
@@ -638,7 +638,7 @@ ARRL has petitioned the FCC to give Technicians more HF voice and data privilege
 
 ![Band charts for 80, 40, 20, 15 and 10 meters showing segments for Extra, General and Technician: Technicians have CW only on parts of 80, 40 and 15 meters, nothing on 20 meters, and CW, data and a phone segment on 10 meters](figures/fig_hf_privileges.svg)
 
-*Figure 6. Simplified HF privileges by class on five popular bands (Advanced and Novice omitted; some bands, like 60 meters, have extra rules). The ARRL's printable US band chart is the authoritative one-page version.*
+*Figure 6. Simplified HF privileges by class on five popular bands (Advanced and Novice omitted; some bands, like 60 meters, have extra rules). Technicians are limited to 200 W PEP on all of their HF segments, including 10 meters. The ARRL's printable US band chart is the authoritative one-page version.*
 
 > [!TIP]
 > **Plan to upgrade.** Many people pass Technician and General on the same day. You can take as many elements as you like at one session, and most teams let you try the next element free if you pass the first.

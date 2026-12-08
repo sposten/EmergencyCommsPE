@@ -125,7 +125,7 @@ def fig_hf_privileges():
         ax.set_xticklabels([f"{t:.3f}".rstrip("0").rstrip(".") for t in ticks], fontsize=8.5)
     axes[-1].set_xlabel("Frequency (MHz)")
     handles = [Rectangle((0, 0), 1, 1, color=colors[k]) for k in ("cw", "ph", "cwonly")]
-    fig.legend(handles, ["CW and data", "Phone (voice) and CW", "CW only (Technician, 200 W PEP)"],
+    fig.legend(handles, ["CW and data", "Phone (voice) and CW", "CW only (Technician)"],
                loc="lower center", ncol=3, fontsize=9, bbox_to_anchor=(0.5, -0.04))
     fig.tight_layout(rect=(0, 0.04, 1, 1))
     save(fig, "fig_hf_privileges.svg")

@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T20:50:06.340514</dc:date>
+    <dc:date>2026-12-08T00:52:38.091531</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -32,22 +32,22 @@ z
    <g id="line2d_1">
     <path d="M 82.85853 138.988359 
 L 82.85853 44.740359 
-" clip-path="url(#p37ea4b43c2)" style="fill: none; stroke: #2563eb; stroke-width: 4; stroke-linecap: square"/>
+" clip-path="url(#p5c779c558f)" style="fill: none; stroke: #2563eb; stroke-width: 4; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 82.85853 138.988359 
 L 31.208943 176.687559 
-" clip-path="url(#p37ea4b43c2)" style="fill: none; stroke: #0f172a; stroke-width: 2.5; stroke-linecap: square"/>
+" clip-path="url(#p5c779c558f)" style="fill: none; stroke: #0f172a; stroke-width: 2.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 82.85853 138.988359 
 L 134.508117 176.687559 
-" clip-path="url(#p37ea4b43c2)" style="fill: none; stroke: #0f172a; stroke-width: 2.5; stroke-linecap: square"/>
+" clip-path="url(#p5c779c558f)" style="fill: none; stroke: #0f172a; stroke-width: 2.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
     <path d="M 82.85853 138.988359 
 L 82.85853 190.824759 
-" clip-path="url(#p37ea4b43c2)" style="fill: none; stroke: #64748b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p5c779c558f)" style="fill: none; stroke: #64748b; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <text style="font-size: 9.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #64748b" x="87.700679" y="193.180959" transform="rotate(-0 87.700679 193.180959)">coax to radio</text>
@@ -84,40 +84,40 @@ L 70.532084 52.260013
    <g id="line2d_5">
     <path d="M 239.42134 88.064037 
 L 307.77634 88.064037 
-" clip-path="url(#p9b9f6277e1)" style="fill: none; stroke: #2563eb; stroke-width: 4; stroke-linecap: square"/>
+" clip-path="url(#p4a2351aa44)" style="fill: none; stroke: #2563eb; stroke-width: 4; stroke-linecap: square"/>
    </g>
    <g id="line2d_6">
     <path d="M 313.102703 88.064037 
 L 381.457703 88.064037 
-" clip-path="url(#p9b9f6277e1)" style="fill: none; stroke: #2563eb; stroke-width: 4; stroke-linecap: square"/>
+" clip-path="url(#p4a2351aa44)" style="fill: none; stroke: #2563eb; stroke-width: 4; stroke-linecap: square"/>
    </g>
    <g id="line2d_7">
     <path d="M 310.439522 88.064037 
 L 310.439522 194.473069 
-" clip-path="url(#p9b9f6277e1)" style="fill: none; stroke: #64748b; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p4a2351aa44)" style="fill: none; stroke: #64748b; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_8">
     <defs>
-     <path id="md3fe86177a" d="M -3.5 3.5 
+     <path id="m89a6d2700f" d="M -3.5 3.5 
 L 3.5 3.5 
 L 3.5 -3.5 
 L -3.5 -3.5 
 z
 " style="stroke: #0f172a; stroke-linejoin: miter"/>
     </defs>
-    <g clip-path="url(#p9b9f6277e1)">
-     <use xlink:href="#md3fe86177a" x="310.439522" y="88.064037" style="fill: #0f172a; stroke: #0f172a; stroke-linejoin: miter"/>
+    <g clip-path="url(#p4a2351aa44)">
+     <use xlink:href="#m89a6d2700f" x="310.439522" y="88.064037" style="fill: #0f172a; stroke: #0f172a; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="line2d_9">
     <path d="M 228.768612 88.064037 
 L 239.42134 88.064037 
-" clip-path="url(#p9b9f6277e1)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+" clip-path="url(#p4a2351aa44)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
    </g>
    <g id="line2d_10">
     <path d="M 381.457703 88.064037 
 L 392.110431 88.064037 
-" clip-path="url(#p9b9f6277e1)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+" clip-path="url(#p4a2351aa44)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
    </g>
    <g id="text_5">
     <text style="font-size: 9.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #64748b" x="313.990431" y="191.432811" transform="rotate(-0 313.990431 191.432811)">coax feed at the center</text>
@@ -164,10 +164,10 @@ L 246.936065 113.226359
   </g>
  </g>
  <defs>
-  <clipPath id="p37ea4b43c2">
+  <clipPath id="p5c779c558f">
    <rect x="8.612249" y="21.178359" width="142.036364" height="188.496"/>
   </clipPath>
-  <clipPath id="p9b9f6277e1">
+  <clipPath id="p4a2351aa44">
    <rect x="186.157703" y="21.178359" width="213.054545" height="188.496"/>
   </clipPath>
  </defs>

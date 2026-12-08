@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T20:50:06.323227</dc:date>
+    <dc:date>2026-12-08T00:52:38.074459</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -31,7 +31,7 @@ z
   <g id="axes_1">
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="m546a66eaa3" d="M 382.642616 -42.534775 
+     <path id="m043afc3eb9" d="M 382.642616 -42.534775 
 L 382.642616 -8.070069 
 L 381.560456 -8.730811 
 L 380.475873 -9.387568 
@@ -636,8 +636,8 @@ L 382.642616 -42.534775
 z
 " style="stroke: #d9f99d"/>
     </defs>
-    <g clip-path="url(#p86d571355e)">
-     <use xlink:href="#m546a66eaa3" x="0" y="209.7" style="fill: #d9f99d; stroke: #d9f99d"/>
+    <g clip-path="url(#pab4d4444a7)">
+     <use xlink:href="#m043afc3eb9" x="0" y="209.7" style="fill: #d9f99d; stroke: #d9f99d"/>
     </g>
    </g>
    <g id="FillBetweenPolyCollection_2">
@@ -1244,7 +1244,7 @@ L 416.071047 93.047126
 L 417.372547 93.865883 
 L 418.671139 94.689608 
 z
-" clip-path="url(#p86d571355e)" style="fill: #c7d2fe; fill-opacity: 0.9; stroke: #c7d2fe; stroke-opacity: 0.9"/>
+" clip-path="url(#pab4d4444a7)" style="fill: #c7d2fe; fill-opacity: 0.9; stroke: #c7d2fe; stroke-opacity: 0.9"/>
    </g>
    <g id="line2d_1">
     <path d="M 382.642616 167.165225 
@@ -1292,11 +1292,11 @@ L 35.500009 159.501301
 L 27.792272 163.901459 
 L 22.357384 167.165225 
 L 22.357384 167.165225 
-" clip-path="url(#p86d571355e)" style="fill: none; stroke: #16a34a; stroke-width: 1.5; stroke-linecap: square"/>
+" clip-path="url(#pab4d4444a7)" style="fill: none; stroke: #16a34a; stroke-width: 1.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <defs>
-     <path id="m435c98d0bb" d="M 0 3 
+     <path id="m6c5e644231" d="M 0 3 
 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
 C 2.683901 1.55874 3 0.795609 3 0 
 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
@@ -1308,21 +1308,21 @@ C -1.55874 2.683901 -0.795609 3 0 3
 z
 " style="stroke: #0f172a"/>
     </defs>
-    <g clip-path="url(#p86d571355e)">
-     <use xlink:href="#m435c98d0bb" x="52.590408" y="150.648849" style="fill: #0f172a; stroke: #0f172a"/>
+    <g clip-path="url(#pab4d4444a7)">
+     <use xlink:href="#m6c5e644231" x="52.590408" y="150.648849" style="fill: #0f172a; stroke: #0f172a"/>
     </g>
    </g>
    <g id="line2d_3">
     <path d="M 52.590408 150.648849 
 L 108.21386 58.299783 
 L 202.5 116.338235 
-" clip-path="url(#p86d571355e)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#pab4d4444a7)" style="fill: none; stroke: #2563eb; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
     <path d="M 202.5 116.338235 
 L 296.78614 58.299783 
 L 352.409592 150.648849 
-" clip-path="url(#p86d571355e)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #2563eb; stroke-width: 2"/>
+" clip-path="url(#pab4d4444a7)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #2563eb; stroke-width: 2"/>
    </g>
    <g id="line2d_5">
     <path d="M 52.590408 147.77679 
@@ -1345,7 +1345,7 @@ L 76.518471 137.316961
 L 78.03944 136.723808 
 L 79.563202 136.137865 
 L 81.089722 135.559148 
-" clip-path="url(#p86d571355e)" style="fill: none; stroke: #16a34a; stroke-width: 3; stroke-linecap: square"/>
+" clip-path="url(#pab4d4444a7)" style="fill: none; stroke: #16a34a; stroke-width: 3; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <text style="font-size: 9.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0f172a" x="202.5" y="25.581176" transform="rotate(-0 202.5 25.581176)">ionosphere (F layer, a few hundred km up)</text>
@@ -1369,7 +1369,7 @@ L 81.089722 135.559148
   </g>
  </g>
  <defs>
-  <clipPath id="p86d571355e">
+  <clipPath id="pab4d4444a7">
    <rect x="7.2" y="7.2" width="390.6" height="195.3"/>
   </clipPath>
  </defs>
