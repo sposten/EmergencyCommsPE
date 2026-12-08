@@ -1775,7 +1775,7 @@ Right channel? → Tone **mode** on and value correct? → Offset direction and 
 
 ## Appendix D: Answers to the Try It Yourself Problems
 
-§1–8, §14–19, §21–23, §25–26, §28–33, §35–38 are practical or open-ended.
+§1–8, §14–19, §21–23, §25–26, §28–29 and §35–38 are practical or open-ended (§30–33 have no exercises).
 
 - **§9:** (a) $300/146.52 = 2.05$ m, the 2-meter band; (b) $300/7.2 = 41.7$ m, the 40-meter band; (c) $300/446 = 0.67$ m = 67 cm, the 70-centimeter band.
 - **§10:** about $15/3 = 5$ SSB signals.
