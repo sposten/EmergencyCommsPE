@@ -1113,7 +1113,7 @@ Then Jordan finds the **Hollis Amateur Radio Club** website, which announces a f
 |---|---|---|
 | 1 | Rules and operating (T1, T2) | 20 minutes a day on HamStudy.org; listens to the club net on a borrowed scanner |
 | 2 | Waves, propagation, electricity (T3, T5) | Works every math question by hand once |
-| 3 | Components, equipment, modes, antennas (T6–T9) | First full practice exam: 74%, just under passing |
+| 3 | Components, equipment, modes, antennas (T6–T9) | First full practice exam: 71% (25 of 35), one question short of passing |
 | 4 | Safety (T0), weak areas | Four practice exams in a row at 86–91% |
 
 Before exam day, Jordan registers in **CORES** for an FRN. At the session (in a library meeting room, three VEs, \$15 fee), Jordan passes Element 2 with 31 of 35, and is invited to try Element 3 for free, missing it by four questions. ("Next time.") Jordan pays the FCC fee in CORES the day the file number arrives, and nine days after the exam the call sign **KF0ABC** appears in ULS.
