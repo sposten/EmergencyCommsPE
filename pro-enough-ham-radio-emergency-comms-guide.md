@@ -617,7 +617,7 @@ The US has three amateur license classes available to new applicants. Each requi
 | License | Exam(s) | Questions / pass mark | Big-picture privileges |
 |---|---|---|---|
 | **Technician** | Element 2 | 35 questions, 26 correct | All amateur bands **above 50 MHz** (6 m, 2 m, 1.25 m, 70 cm and up); limited HF (below) |
-| **General** | Elements 2 + 3 | 35 questions, 26 correct | Most of every HF band, voice and data, up to 1,500 W |
+| **General** | Elements 2 + 3 | 35 questions, 26 correct | Most of the HF bands, voice and data, up to 1,500 W on most bands (30 m is CW/data at 200 W; 60 m has lower limits) |
 | **Amateur Extra** | Elements 2 + 3 + 4 | 50 questions, 37 correct | Every amateur frequency, including the edges of the HF bands |
 
 No Morse code test is required for any class, and the FCC sets no minimum age. Older Novice and Advanced licenses are no longer issued but can still be renewed by people who hold them.
