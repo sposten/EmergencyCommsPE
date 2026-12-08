@@ -827,7 +827,7 @@ Every radio differs, but the steps are similar: switch to **VFO** (frequency) mo
 
 1. **Connect the radio** with its programming cable. Cheap cables with counterfeit USB chips are a common source of trouble; buy one recommended for your model or a cable with a genuine chip.
 2. **Download from radio** first (Radio → Download From Radio) and **save that file** as a backup before changing anything.
-3. **Edit the channel list** like a spreadsheet: frequency, name, duplex (+, −, split, off), offset, tone mode, tone, power.
+3. **Edit the channel list** like a spreadsheet: frequency, name, duplex (blank/`(None)` for simplex, `+` or `−` for repeaters, `split` for odd splits, or `off` to disable transmit), offset, tone mode, tone, power.
 4. **Import repeaters** from an online directory using CHIRP's data-source query feature, or paste from a file your club shares.
 5. **Upload to radio**, then test each channel.
 
@@ -838,11 +838,11 @@ A starter channel plan for a new Technician might look like this (fill in your o
 | 1 | LOCAL RPT | 146.940 | − 0.600 | 100.0 | Main county repeater, net night |
 | 2 | BACKUP RPT | 147.150 | + 0.600 | 127.3 | Second repeater |
 | 3 | 70CM RPT | 443.500 | + 5.000 | 127.3 | UHF repeater |
-| 4 | 2M CALL | 146.520 | off (simplex) | none | National simplex calling |
-| 5 | ARES SPX | 147.540 | off | none | Your group's simplex frequency (ask) |
-| 6 | 70CM CALL | 446.000 | off | none | National 70 cm simplex calling |
-| 7 | APRS | 144.390 | off | none | Listen only unless you set up APRS |
-| 8–14 | WX1–WX7 | 162.400–162.550 | TX off | none | NOAA weather, receive only |
+| 4 | 2M CALL | 146.520 | (None) (simplex) | none | National simplex calling |
+| 5 | ARES SPX | 147.540 | (None) (simplex) | none | Your group's simplex frequency (ask) |
+| 6 | 70CM CALL | 446.000 | (None) (simplex) | none | National 70 cm simplex calling |
+| 7 | APRS | 144.390 | off (TX disabled) | none | Listen only unless you set up APRS |
+| 8–14 | WX1–WX7 | 162.400–162.550 | off (TX disabled) | none | NOAA weather, receive only |
 
 > [!TIP]
 > **Share one file.** Many ARES groups and clubs publish a standard CHIRP file so everyone's channel 1 is the same repeater. During an activation, "go to channel 5" is faster and less error-prone than reading out a frequency, offset and tone.
@@ -1542,7 +1542,7 @@ Right channel? → Tone **mode** on and value correct? → Offset direction and 
 - **Directed net:** a net in which stations talk only when net control calls on them.
 - **DMR (Digital Mobile Radio):** a digital voice standard used by hams and businesses.
 - **D-STAR:** a digital voice and data system for amateur radio.
-- **Duplex:** a radio's setting for transmitting on a different frequency than it receives (+, −, split, or off).
+- **Duplex:** a radio's setting for whether and how transmit frequency differs from receive (blank/`(None)` for simplex, `+` or `−` for standard repeater offset, `split` for custom transmit/receive frequencies, or `off` in CHIRP to disable transmit).
 
 ### E
 - **EAS (Emergency Alert System):** alerts over broadcast radio, TV, cable and satellite.
