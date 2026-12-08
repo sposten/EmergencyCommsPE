@@ -1600,7 +1600,7 @@ Right channel? → Tone **mode** on and value correct? → Offset direction and 
 - **LiFePO4 (lithium iron phosphate):** a stable lithium battery chemistry popular for 12 V radio power.
 - **Line of sight:** VHF/UHF propagation that needs a mostly clear path.
 - **Long Fast / Long Turbo:** Meshtastic modem presets; nodes must use the same preset to hear each other.
-- **LoRa (Long Range):** a low-power, narrow-band digital modulation used by Meshtastic.
+- **LoRa (Long Range):** a low-power, chirp spread-spectrum digital modulation used by Meshtastic.
 
 ### M
 - **Mass care:** the emergency management function covering shelter, feeding and related services.
