@@ -549,7 +549,7 @@ Radio is safe when you follow a few common-sense rules. The hazards are real but
 
 #### RF exposure
 
-RF energy at high enough levels heats body tissue. It's **non-ionizing**, meaning it doesn't break chemical bonds the way X-rays do, but the FCC still sets **maximum permissible exposure** limits for people near transmitting antennas. Since the FCC updated its rules in 2021, every amateur station must comply with those exposure limits, and the operator is responsible for evaluating the station (many low-power and handheld setups fall under simple exemptions, but you should know how to check). The ARRL's RF exposure pages include a calculator that does the math for a given power, antenna and distance.
+RF energy at high enough levels heats body tissue. It's **non-ionizing**, meaning it doesn't break chemical bonds the way X-rays do, but the FCC still sets **maximum permissible exposure** limits for people near transmitting antennas. Since the FCC updated its rules in 2021 (with the transition for existing stations ending in May 2023), the old blanket power exemptions are gone: every amateur station must comply with those exposure limits, and the operator is responsible for checking whether the station meets the FCC's formula-based exemptions or needs an evaluation. Low-power fixed stations well away from people often qualify as exempt, while handhelds held close to the body generally don't qualify for those simple exemptions and rely on manufacturer compliance data or evaluation plus safe operating habits. The ARRL's RF exposure pages include a calculator that does the math for a given power, antenna and distance.
 
 Practical habits:
 
